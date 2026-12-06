@@ -6,6 +6,8 @@ DOMAIN-SUFFIX,music.gdstudio.xyz
 DOMAIN-SUFFIX,lmb.ccwu.cc
 # 南非
 DOMAIN-SUFFIX,fakenas.eu.org
+DOMAIN-SUFFIX,workbuddy.ai
+
 
 # IP
 SRC-IP-CIDR,192.129.247.29/32,no-resolve
