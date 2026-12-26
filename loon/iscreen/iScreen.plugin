@@ -1,0 +1,22 @@
+#!name = iScreen 会员解锁 v2
+#!desc = 解锁 iScreen（我的桌面）VIP 权益：改写 cs.kuso.xyz/configs* 的会员与广告开关、递归改写 hzm.kuso.xyz/user/info* 的会员字段，并拦截 pay.kuso.xyz/pay/pay-check 支付校验
+#!author = WorkBuddy
+#!homepage = https://www.iscreenapp.com/
+#!date = 2026-12-26
+#!tag = iScreen,会员解锁
+#!type = normal
+
+[Script]
+# 配置接口：/configs 与 /configs2/default 都会被这条正则命中
+http-response ^https?:\/\/cs\.kuso\.xyz\/configs script-path=iScreen.config.js,requires-body=true,max-size=0,timeout=30,tag=iScreen配置解锁
+# 会员状态：/user/info 与 /user/infos 都会被这条正则命中
+http-response ^https?:\/\/hzm\.kuso\.xyz\/user\/info script-path=iScreen.user.js,requires-body=true,max-size=0,timeout=30,tag=iScreen会员状态
+
+[Rewrite]
+# 支付校验直接返回 200 + {}，避免服务端把会员状态改回未开通
+^https?:\/\/pay\.kuso\.xyz\/pay\/pay-check reject-dict
+
+[MitM]
+# buy.itunes.apple.com / sandbox.itunes.apple.com 仅用于观察 App 是否在本地直连苹果 verifyReceipt；
+# 若抓包中始终没有这两个域名的请求，说明会员判定走的是 StoreKit 本地权益，与网络改写无关
+hostname = cs.kuso.xyz, pay.kuso.xyz, hzm.kuso.xyz, buy.itunes.apple.com, sandbox.itunes.apple.com
