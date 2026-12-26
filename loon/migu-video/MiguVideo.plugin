@@ -1,0 +1,25 @@
+#!name = 咪咕视频 界面净化
+#!desc = 咪咕视频去广告与界面净化：拦截广告请求、清空推荐流与搜索热词、底栏只留首页/体育/我的、个人中心推广清空；播放地址加 4K/杜比/H265 参数，不动账号
+#!author = your98k
+#!homepage = https://github.com/your98k/Rule-Hub
+#!date = 2026-12-26
+#!tag = 咪咕视频,去广告
+#!type = normal
+
+[Rule]
+# QUIC 拦截：逼咪咕走 TCP，否则 HTTPS 内容抓不到
+AND,((DOMAIN-SUFFIX,migu.cn),(PROTOCOL,QUIC)),REJECT
+AND,((DOMAIN-SUFFIX,miguvideo.com),(PROTOCOL,QUIC)),REJECT
+
+[Rewrite]
+# 广告请求直接拒绝
+^https?:\/\/.*miguvideo\.com\/(?:request\/sdk|deliver\/site\/batchMatch\/mergeSpot\/miguvideo) reject-404
+
+[MitM]
+hostname = *.miguvideo.com, *.migu.cn, miguvideo.com, migu.cn
+
+[Script]
+# 界面净化：推荐流清空 / 搜索热词清空 / 底栏只留首页、体育、我的 / 个人中心推广清空
+http-response ^https:\/\/.*(miguvideo\.com\/recommend-dynamic\/dataSource\/v\d\/recommend|migu\.cn\/search\/hotword|miguvideo\.com\/app-management\/v\d\/staticcache\/navigation-list\/miguvideo\/ios|miguvideo\.com\/display\/v\d\/static\/PERSONAL_CENTER) script-path=MiguVideo-Clean.js,requires-body=true,tag=咪咕界面净化,timeout=10
+# 画质参数：只给播放地址加 4K/杜比/H265 参数，不动账号
+http-request ^https?:\/\/(play|play-pre)\.miguvideo\.com\/playurl\/ script-path=MiguVideo-Quality.js,tag=咪咕画质,timeout=10
