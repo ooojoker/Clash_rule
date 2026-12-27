@@ -16,7 +16,7 @@ AND,((DOMAIN-SUFFIX,miguvideo.com),(PROTOCOL,QUIC)),REJECT
 ^https?:\/\/.*miguvideo\.com\/(?:request\/sdk|deliver\/site\/batchMatch\/mergeSpot\/miguvideo) reject-404
 
 [MitM]
-hostname = *.miguvideo.com, *.migu.cn, miguvideo.com, migu.cn
+hostname = *.miguvideo.com, *.migu.cn, miguvideo.com, migu.cn, -v.miguvideo.com, -vmesh.miguvideo.com
 
 [Script]
 # 界面净化：推荐流放行（首页正常） / 搜索热词清空 / 底栏只留首页、体育、我的 / 个人中心推广清空
