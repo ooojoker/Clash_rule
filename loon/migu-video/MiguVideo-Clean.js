@@ -1,1 +1,57 @@
-Ly8g5ZKq5ZKV6KeG6aKRIOeVjOmdouWHgOWMlu+8iOWTjeW6lOaUueWGme+8iS0gU3Rhc2gg54mICi8vIOS/ruWkjSAyMDI2LTEyLTI377ya5Yig5o6J5LqGIHJlY29tbWVuZC1keW5hbWljIOa4heepuuaOqOiNkOa1gemCo+S4gOauteOAggovLyDljp/lm6DvvJrpppbpobXlsLHmmK/mjqjojZDmtYHvvIzml6fniYjmioogYi5kYXRhIC8gYi5jb21wb25lbnRzIOe9ruepuu+8jOmmlumhteebtOaOpeepuueZveOAggovLyDnjrDlnKjmjqjojZDmtYHljp/moLfmlL7ooYzvvIzpppbpobXmgaLlpI3mraPluLjvvJvmjqjojZDmtYHph4znmoTlub/lkYrkvY3nlLEgdXJsLXJld3JpdGUg5oumCi8vIOS4k+mXqOeahOW5v+WRiuivt+axgu+8iHJlcXVlc3Qvc2Rr44CBZGVsaXZlci9zaXRlL2JhdGNoTWF0Y2jvvInmjKHmjonjgIIKLy8g5aaC6ZyA5Y+q5ruk5o6o6I2Q5rWB6YeM55qE5bm/5ZGK5Y2h54mH44CB5LiN5Yqo5q2j5bi46KeG6aKR77yM6ZyA5YWI5oqT5LiA5qyhIHJlY29tbWVuZC1keW5hbWljCi8vIOeahOWOn+Wni+ato+aWh+ehruiupOW5v+WRiuWtl+aute+8jOWGjeWKoOi/h+a7pOmAu+i+keOAggovLyDkv53nlZnvvJrmkJzntKLng63or43muIXnqbogLyDlupXmoI/lj6rnlZnpppbpobXjgIHkvZPogrLjgIHmiJHnmoQgLyDkuKrkurrkuK3lv4Pmjqjlub/muIXnqboKKGZ1bmN0aW9uICgpIHsKICB2YXIgdXJsID0gJHJlcXVlc3QudXJsOwogIHZhciByYXcgPSAkcmVzcG9uc2UuYm9keTsKICB2YXIgYm9keVRleHQ7CiAgdHJ5IHsKICAgIGlmICh0eXBlb2YgcmF3ID09PSAic3RyaW5nIikgewogICAgICBib2R5VGV4dCA9IHJhdzsKICAgIH0gZWxzZSBpZiAocmF3ICYmIHR5cGVvZiBUZXh0RGVjb2RlciAhPT0gInVuZGVmaW5lZCIpIHsKICAgICAgYm9keVRleHQgPSBuZXcgVGV4dERlY29kZXIoInV0Zi04IikuZGVjb2RlKHJhdyk7CiAgICB9IGVsc2UgewogICAgICBib2R5VGV4dCA9IFN0cmluZyhyYXcpOwogICAgfQogIH0gY2F0Y2ggKGUpIHsKICAgICRkb25lKHt9KTsKICAgIHJldHVybjsKICB9CiAgdmFyIG9iajsKICB0cnkgewogICAgb2JqID0gSlNPTi5wYXJzZShib2R5VGV4dCk7CiAgfSBjYXRjaCAoZSkgewogICAgJGRvbmUoe30pOwogICAgcmV0dXJuOwogIH0KICB2YXIgYiA9IChvYmogJiYgdHlwZW9mIG9iai5ib2R5ID09PSAib2JqZWN0IiAmJiBvYmouYm9keSAhPT0gbnVsbCkgPyBvYmouYm9keSA6IG51bGw7CiAgaWYgKC9cL3NlYXJjaFwvaG90d29yZC8udGVzdCh1cmwpKSB7CiAgICAkZG9uZSh7IGJvZHk6IEpTT04uc3RyaW5naWZ5KHt9KSB9KTsKICAgIHJldHVybjsKICB9IGVsc2UgaWYgKC9uYXZpZ2F0aW9uLWxpc3RcL21pZ3V2aWRlb1wvaW9zLy50ZXN0KHVybCkpIHsKICAgIHZhciBrZWVwID0gWyLpppbpobUiLCAi5L2T6IKyIiwgIuaIkeeahCJdOwogICAgaWYgKGIgJiYgQXJyYXkuaXNBcnJheShiLmxpc3QpKSB7CiAgICAgIGIubGlzdC5mb3JFYWNoKGZ1bmN0aW9uIChpdGVtKSB7CiAgICAgICAgaWYgKGl0ZW0gJiYgdHlwZW9mIGl0ZW0gPT09ICJvYmplY3QiKSB7CiAgICAgICAgICBpdGVtLmJ5VmVyc2lvbiA9IDA7CiAgICAgICAgICBpZiAoaXRlbS5ib3R0b21CYXIgJiYgQXJyYXkuaXNBcnJheShpdGVtLmJvdHRvbUJhci5idXR0b25Db25maWdzKSkgewogICAgICAgICAgICBpdGVtLmJvdHRvbUJhci5idXR0b25Db25maWdzID0gaXRlbS5ib3R0b21CYXIuYnV0dG9uQ29uZmlncy5maWx0ZXIoZnVuY3Rpb24gKGMpIHsKICAgICAgICAgICAgICByZXR1cm4gYyAmJiBjLmRlZmF1bHRiYXIgJiYga2VlcC5pbmRleE9mKGMuZGVmYXVsdGJhci5kaXNwbGF5VGV4dCB8fCAiIikgIT09IC0xOwogICAgICAgICAgICB9KTsKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0pOwogICAgfQogIH0gZWxzZSBpZiAoL1wvZGlzcGxheVwvdlxkK1wvc3RhdGljXC9QRVJTT05BTF9DRU5URVIvLnRlc3QodXJsKSkgewogICAgaWYgKGIgJiYgYi5oYXNPd25Qcm9wZXJ0eSgiZGF0YSIpICYmIGIuZGF0YSAhPSBudWxsKSBiLmRhdGEgPSB7fTsKICB9IGVsc2UgewogICAgJGRvbmUoe30pOwogICAgcmV0dXJuOwogIH0KICAkZG9uZSh7IGJvZHk6IEpTT04uc3RyaW5naWZ5KG9iaikgfSk7Cn0pKCk7Cg==
+// 咪咕视频 界面净化（响应改写）- Stash 版
+// 修复 2026-12-27：删掉了 recommend-dynamic 清空推荐流那一段。
+// 原因：首页就是推荐流，旧版把 b.data / b.components 置空，首页直接空白。
+// 现在推荐流原样放行，首页恢复正常；推荐流里的广告位由 url-rewrite 拦
+// 专门的广告请求（request/sdk、deliver/site/batchMatch）挡掉。
+// 如需只滤推荐流里的广告卡片、不动正常视频，需先抓一次 recommend-dynamic
+// 的原始正文确认广告字段，再加过滤逻辑。
+// 保留：搜索热词清空 / 底栏只留首页、体育、我的 / 个人中心推广清空
+(function () {
+  var url = $request.url;
+  var raw = $response.body;
+  var bodyText;
+  try {
+    if (typeof raw === "string") {
+      bodyText = raw;
+    } else if (raw && typeof TextDecoder !== "undefined") {
+      bodyText = new TextDecoder("utf-8").decode(raw);
+    } else {
+      bodyText = String(raw);
+    }
+  } catch (e) {
+    $done({});
+    return;
+  }
+  var obj;
+  try {
+    obj = JSON.parse(bodyText);
+  } catch (e) {
+    $done({});
+    return;
+  }
+  var b = (obj && typeof obj.body === "object" && obj.body !== null) ? obj.body : null;
+  if (/\/search\/hotword/.test(url)) {
+    $done({ body: JSON.stringify({}) });
+    return;
+  } else if (/navigation-list\/miguvideo\/ios/.test(url)) {
+    var keep = ["首页", "体育", "我的"];
+    if (b && Array.isArray(b.list)) {
+      b.list.forEach(function (item) {
+        if (item && typeof item === "object") {
+          item.byVersion = 0;
+          if (item.bottomBar && Array.isArray(item.bottomBar.buttonConfigs)) {
+            item.bottomBar.buttonConfigs = item.bottomBar.buttonConfigs.filter(function (c) {
+              return c && c.defaultbar && keep.indexOf(c.defaultbar.displayText || "") !== -1;
+            });
+          }
+        }
+      });
+    }
+  } else if (/\/display\/v\d+\/static\/PERSONAL_CENTER/.test(url)) {
+    if (b && b.hasOwnProperty("data") && b.data != null) b.data = {};
+  } else {
+    $done({});
+    return;
+  }
+  $done({ body: JSON.stringify(obj) });
+})();
