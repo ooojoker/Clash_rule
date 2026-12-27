@@ -21,6 +21,6 @@ hostname = *.miguvideo.com, *.migu.cn, miguvideo.com, migu.cn
 [Script]
 # 界面净化：推荐流放行（首页正常） / 搜索热词清空 / 底栏只留首页、体育、我的 / 个人中心推广清空
 # 脚本用绝对地址，避免相对路径解析不到（iScreen 同款问题）
-http-response ^https:\/\/.*(miguvideo\.com\/recommend-dynamic\/dataSource\/v\d\/recommend|migu\.cn\/search\/hotword|miguvideo\.com\/app-management\/v\d\/staticcache\/navigation-list\/miguvideo\/ios|miguvideo\.com\/display\/v\d\/static\/PERSONAL_CENTER) script-path=https://cdn.jsdelivr.net/gh/ooojoker/Clash_rule@main/loon/migu-video/MiguVideo-Clean.js,requires-body=true,tag=咪咕界面净化,timeout=10
+http-response ^https:\/\/.*(miguvideo\.com\/recommend-dynamic\/dataSource\/v\d\/recommend|migu\.cn\/search\/hotword|miguvideo\.com\/app-management\/v\d\/staticcache\/navigation-list\/miguvideo\/ios|miguvideo\.com\/display\/v\d\/static\/PERSONAL_CENTER) script-path=https://cdn.jsdelivr.net/gh/ooojoker/Clash_rule@32913a1ad6d856e497b206e89eb26d2bbdaa7662/loon/migu-video/MiguVideo-Clean.js,requires-body=true,tag=咪咕界面净化,timeout=10
 # 画质参数：只给播放地址加 4K/杜比/H265 参数，不动账号
 http-request ^https?:\/\/(play|play-pre)\.miguvideo\.com\/playurl\/ script-path=https://cdn.jsdelivr.net/gh/ooojoker/Clash_rule@main/loon/migu-video/MiguVideo-Quality.js,tag=咪咕画质,timeout=10
